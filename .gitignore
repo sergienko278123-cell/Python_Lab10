@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+
+# IDE
+.idea/
+.vscode/
+
+# Docker volumes (якщо вони створюються локально в папці)
+pgdata/
